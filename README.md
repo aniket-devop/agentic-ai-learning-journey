@@ -1,8 +1,8 @@
-# 🤖 Agentic AI Course Notes
+# 🤖 Agentic AI Learning Journey
 
-Ye repo meri **Agentic AI course** ki learning journey hai. Sir jo class me padhate hain, usko main yahan apne words me notes, diagrams aur code ke saath likhta hun.
+This repo is my learning journey through an **Agentic AI course**. Whatever is taught in class, I document here in my own words with notes, diagrams and code.
 
-> **Goal:** LLM banana nahi, balki LLM ke upar **AI Agents, Multi-Agent Orchestration, AI Governance aur AI Gateway** banana seekhna.
+> **Goal:** Not to build LLMs, but to learn how to build **AI Agents, Multi-Agent Orchestrators, AI Governance and AI Gateways** on top of them.
 
 ---
 
@@ -23,7 +23,7 @@ Ye repo meri **Agentic AI course** ki learning journey hai. Sir jo class me padh
 ## 🗂️ Repo Structure
 
 ```
-agentic-ai-course-notes/
+agentic-ai-learning-journey/
 ├── README.md
 ├── .gitignore
 ├── 01-agent-architecture/
@@ -40,34 +40,34 @@ agentic-ai-course-notes/
 
 ---
 
-## 🧠 Key Takeaways (ab tak)
+## 🧠 Key Takeaways (So Far)
 
-1. **LLM ka gyan limited hai** – wo sirf utna bolta hai jitna usne training me seekha. Live data aur actions ke liye tools chahiye.
-2. **Agent = LLM + Tools + Memory/Knowledge.** Agent decide karta hai ki kya karna hai, LLM sochta hai, tools kaam karte hain.
-3. **MCP (Model Context Protocol)** tools ko expose karne ka standard tareeka hai.
-4. **RAG** se LLM ko apna private data diya jata hai.
-5. Paisa/job **agents, orchestration, governance aur gateway** me hai, LLM banane me nahi.
+1. **An LLM's knowledge is limited.** It can only answer based on what it learned during training. For live data and real actions, it needs tools.
+2. **Agent = LLM + Tools + Memory/Knowledge.** The agent decides what to do, the LLM does the reasoning, and the tools do the work.
+3. **MCP (Model Context Protocol)** is a standard way to expose tools to agents.
+4. **RAG** is how an LLM gets access to your private data.
+5. The real opportunity is in **agents, orchestration, governance and gateways**, not in building LLMs from scratch.
 
 ---
 
-## ▶️ Kaise use karein
+## ▶️ How to Use
 
 ```bash
-git clone https://github.com/<username>/agentic-ai-course-notes.git
-cd agentic-ai-course-notes
+git clone https://github.com/aniket-devop/agentic-ai-learning-journey.git
+cd agentic-ai-learning-journey
 ```
 
-Har folder ke andar ka `README.md` padho, wahan us topic ka summary aur code chalane ka tareeka likha hai.
+Read the `README.md` inside each folder for a summary of that topic and instructions to run the code.
 
 ---
 
-## ⚠️ Note
+## ⚠️ Notes
 
-- API keys kabhi commit mat karo. `.env` file use karo (already `.gitignore` me hai).
-- Ye personal learning notes hain, official documentation nahi.
+- Never commit API keys. Use a `.env` file (already listed in `.gitignore`).
+- These are personal learning notes, not official documentation.
 
 ---
 
 ## 👤 Author
 
-**<Tumhara Naam>** · [GitHub](https://github.com/<username>) · [LinkedIn](https://linkedin.com/in/<username>)
+**Aniket Kumar** · [GitHub](https://github.com/aniket-devop)
